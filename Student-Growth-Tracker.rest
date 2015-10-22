@@ -1,0 +1,69 @@
+==================
+ Coding Standards
+==================
+
+.. topic:: This document will be a work in progress until we can decide on how
+           best to handle this.
+
+           While we're still early in development, please just use plain ``html``
+           markup; no ``style`` attributes, no ``css`` classes other than
+           standard Bootstrap_ classes, etc.
+
+           Also, don't try to make things look nice. Getting the structure right
+           is the most important thing in terms of UI development. I know it's
+           fun to make things look pretty, but it's a bottomless rabbit hole that
+           we really can't afford to get stuck in. This document exists to avoid
+           the rabbit hole, as well as ensure that the UI has a uniform look and
+           feel.
+
+
+HTML Views
+==========
+
+--------------------------
+ Use Bootstrap_ classes
+--------------------------
+
+.. rubric:: We should never use the ``style`` attribute. Ever. There are no
+            special cases. If necessary, create a new ``css`` class to do what
+            you need. Someone else will probably need it too.
+
+Bootstrap provides ``css`` classes for handling page layout. If we use them, we
+automatically get a *responsive* and *mobile-friendly* UI.
+
+
+Tables
+------
+
+For tables, just use the plain table tags, plus the ``table`` bootstrap css class.
+
+For example::
+
+  <table class="table">
+    <tr>
+      <td></td>
+      <td></td>
+    </tr>
+  </table>
+
+
+- **TABLES ARE ONLY EVER TO BE USED FOR TABULAR DATA!**
+
+- All tables will have the ``table`` bootstrap_ css class.
+- Table header columns will use ``<th>`` tags, not ``<td>`` tags.
+
+Header tags
+-----------
+
+- Use header tags only for headers.
+- Always start with ``<h1>`` as the top-level tag. We can adjust the size of the
+  fonts if necessary.
+- Header tags should only be nested inside ``<body>`` or ``<div>`` tags.
+- The only markup inside header (``<h#>``) tags should be anchor (``<a>``) tags.
+
+
+Python
+======
+
+
+.. Boostrap: http://getbootstrap.com/
