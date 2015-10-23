@@ -20,6 +20,38 @@
 HTML Views
 ==========
 
+----------------------
+ Basic view structure
+----------------------
+
+Views should have this basic structure::
+
+  {{extend 'layout.html'}}
+
+  <h1>Section appropriate header</h1>
+
+  <div class="row">
+     <h2>Subsection header</h2>
+
+    <h3>Other headers if necessary</h3>
+
+    <div class="col-sm-##">
+      Content
+    </div>
+    <div class="col-sm-##">
+      Content
+    </div>
+    .
+    .
+    .
+  </div>
+  <div class="row">
+    .
+    .
+    .
+  </div>
+
+
 --------------------------
  Use Bootstrap_ classes
 --------------------------
