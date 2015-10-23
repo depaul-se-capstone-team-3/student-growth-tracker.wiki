@@ -98,4 +98,4 @@ Python
 ======
 
 
-.. _Boostrap: http://getbootstrap.com/
+.. _Bootstrap: http://getbootstrap.com/
