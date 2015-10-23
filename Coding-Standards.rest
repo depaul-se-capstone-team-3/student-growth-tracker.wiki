@@ -7,7 +7,7 @@
 
            While we're still early in development, please just use plain ``html``
            markup; no ``style`` attributes, no ``css`` classes other than
-           standard Bootstrap_ classes, etc.
+           standard `Bootstrap`_ classes, etc.
 
            Also, don't try to make things look nice. Getting the structure right
            is the most important thing in terms of UI development. I know it's
@@ -53,21 +53,21 @@ Views should have this basic structure::
 
 
 --------------------------
- Use Bootstrap_ classes
+ Use `Bootstrap`_ classes
 --------------------------
 
 .. rubric:: We should never use the ``style`` attribute. Ever. There are no
             special cases. If necessary, create a new ``css`` class to do what
             you need. Someone else will probably need it too.
 
-Bootstrap provides ``css`` classes for handling page layout. If we use them, we
-automatically get a *responsive* and *mobile-friendly* UI.
+`Bootstrap`_ provides ``css`` classes for handling page layout. If we use them,
+we automatically get a *responsive* and *mobile-friendly* UI.
 
 
 Tables
 ------
 
-For tables, just use the plain table tags, plus the ``table`` bootstrap css class.
+For tables, just use the plain table tags, plus the ``table`` `bootstrap`_ css class.
 
 For example::
 
@@ -81,7 +81,7 @@ For example::
 
 - **TABLES ARE ONLY EVER TO BE USED FOR TABULAR DATA!**
 
-- All tables will have the ``table`` bootstrap_ css class.
+- All tables will have the ``table`` `bootstrap`_ css class.
 - Table header columns will use ``<th>`` tags, not ``<td>`` tags.
 
 Header tags
@@ -98,4 +98,4 @@ Python
 ======
 
 
-.. Boostrap: http://getbootstrap.com/
+.. _Boostrap: http://getbootstrap.com/
