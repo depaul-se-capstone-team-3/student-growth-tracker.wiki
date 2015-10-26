@@ -4,3 +4,7 @@
 
 [[Coding Standards|Coding-Standards]]
 =====================================
+
+[[Examples|Examples]]
+=====================
+
