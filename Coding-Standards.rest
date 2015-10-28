@@ -97,5 +97,14 @@ Header tags
 Python
 ======
 
+----------
+ Comments
+----------
+
+Docstrings
+----------
+
+Per `PEP 0257`_, \"always use ``"""triple double quotes"""`` around docstrings.\"
 
 .. _Bootstrap: http://getbootstrap.com/
+.. _PEP 0257: https://www.python.org/dev/peps/pep-0257/
