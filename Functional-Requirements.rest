@@ -1,0 +1,5 @@
+=========================
+ Functional Requirements
+=========================
+
+#. Whenever you redirect a user, inform them via ``response.flash`` **AND** ``session.flash`` about what happened and why.
