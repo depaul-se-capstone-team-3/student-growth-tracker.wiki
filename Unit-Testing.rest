@@ -87,6 +87,8 @@ OK
 
 ```
 
+If your tests passed, you should see something like this indicating your test was "OK"
+
 ________
 
 ```python
