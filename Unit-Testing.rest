@@ -19,7 +19,7 @@ Example
 =========
 
 This example should be at:
-``applications\student_growth_tracker\testing\test_controllers\grades_test.py``
+``..\web2py\applications\student_growth_tracker\testing\test_controllers\grades_test.py``
 
 ``grades_test.py``
 
