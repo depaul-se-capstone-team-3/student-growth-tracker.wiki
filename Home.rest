@@ -1,13 +1,20 @@
-=============
- What's here
-=============
+=============================
+ Student Growth Tracker Wiki
+=============================
 
-[[Coding Standards|Coding-Standards]]
-=====================================
+This project is currently closed to outside contributions as it's the DePaul
+University CDM_ Capstone Software Engineering project for the authors listed in Readme.rst.
 
-[[Examples|Examples]]
-=====================
+Contributing
+============
+
+- [[Coding Standards|Coding-Standards]]
+- [[Code Examples|Examples]]
+
+
+Requirements
+============
 
 [[Functional Requirements|Functional-Requirements]]
-===================================================
 
+.. _DePaul University CDM: https://cdm.depaul.edu

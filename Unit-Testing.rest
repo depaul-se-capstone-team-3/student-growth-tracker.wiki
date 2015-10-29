@@ -1,6 +1,10 @@
-==============
-Stuff to read
-==============
-Some article and example on Unit Testing with web2py.
+=====================
+ web2py Unit Testing
+=====================
 
-"Official Example":http://web2py.com/AlterEgo/default/show/260
+Some articles and examples on Unit Testing with web2py.
+
+
+- `Book example <http://web2py.com/books/default/chapter/29/14/other-recipes#Functional-testing>`_.
+- An `example project <https://github.com/pmcilwaine/web2py_unit_test>`_ on GitHub.
+- An `Old and horribly out of date example <http://web2py.com/AlterEgo/default/show/260>`_.
