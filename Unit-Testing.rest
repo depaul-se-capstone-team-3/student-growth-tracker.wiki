@@ -18,7 +18,7 @@ Some article and example on Unit Testing with web2py.
 Example
 =========
 
-``grades_test.py``::
+``grades_test.py``
 
 ```python    
     import unittest
