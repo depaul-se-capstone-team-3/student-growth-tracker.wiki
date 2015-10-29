@@ -11,7 +11,9 @@ was truncated to remove clutter.
 Controller:
 ===========
 
-``classes.py``::
+``classes.py``
+
+.. code_block:: Python
 
     def index():
         """
@@ -152,7 +154,9 @@ Controller:
 View:
 =====
 
-``views/classes/index.html``::
+``views/classes/index.html``
+
+.. code_block:: html
 
    {{extend 'layout.html'}}
 

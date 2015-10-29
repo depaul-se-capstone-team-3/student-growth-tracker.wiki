@@ -2,9 +2,86 @@
  web2py Unit Testing
 =====================
 
-Some articles and examples on Unit Testing with web2py.
+
+Articles and Examples
+=====================
+
+- `Book example`_
+- `GitHub example`_
+- `Old and horribly out of date example`_
+  Note: Read the very last sentence at the very bottom first.
+- `Even older and more out of date example`_
+- `Good Example`_
 
 
-- `Book example <http://web2py.com/books/default/chapter/29/14/other-recipes#Functional-testing>`_.
-- An `example project <https://github.com/pmcilwaine/web2py_unit_test>`_ on GitHub.
-- An `Old and horribly out of date example <http://web2py.com/AlterEgo/default/show/260>`_.
+Python Unit Test Convention
+===========================
+
+`unittest library documentation`_
+
+-----------
+ Important
+-----------
+
+A test case is created by subclassing ``unittest.TestCase``. Individual tests
+are defined with methods whose names start with the letters ``test``. This naming
+convention informs the test runner about which methods represent tests.
+
+---------
+ Example
+---------
+
+THis example is a combination of the `GitHub example`_ and the `Old and horribly
+out of date example`_.
+
+``grades_test``
+
+.. code-block:: python
+
+import unittest
+import copy
+
+from gluon.globals import Request
+
+#from gluon import current
+#db = DAL('sqlite://storage.sqlite')
+#current.db = db
+
+execfile("applications/student_growth_tracker/controllers/grades.py", globals())
+
+#db = test_db
+#db(db.grade.id>0).delete()
+#db.commit()
+
+
+#to run in command prompt, navigate to web2py folder then type the following:
+#python web2py.py -S student_growth_tracker -M -R applications\student_growth_tracker\testing\test_controllers\grades_test.py
+
+class TestGradeCreate(unittest.TestCase):
+#    def setUp(self):
+#        test_db = DAL('sqlite://testing.sqlite')  # Name and location of the test DB file
+#        for tablename in db.tables:  # Copy tables!
+#            table_copy = [copy.copy(f) for f in db[tablename]]
+#            test_db.define_table(tablename, *table_copy)
+
+#        db = test_db
+#        db(db.grade.id>0).delete()
+#        db.commit()
+
+    def test_one(self):
+        self.assertEqual('foo'.upper(), 'FOO')
+
+    def test_two(self):
+        self.assertEqual('boo'.upper(), 'BOO')
+
+        
+suite = unittest.TestSuite()
+suite.addTest(unittest.makeSuite(TestGradeCreate))
+unittest.TextTestRunner(verbosity=2).run(suite)
+
+.. _Book example: http://web2py.com/books/default/chapter/29/14/other-recipes#Functional-testing
+.. _GitHub example: https://github.com/pmcilwaine/web2py_unit_test
+.. _Old and horribly out of date example: http://web2py.com/AlterEgo/default/show/260
+.. _Even older and more out of date example: http://www.web2py.com/AlterEgo/default/show/213
+.. _Good Example: http://www.web2pyslices.com/slice/show/1392/unit-testing
+.. _unittest library documentation: https://docs.python.org/2/library/unittest.html
