@@ -79,7 +79,7 @@ Database drivers available: sqlite3, imaplib, pyodbc, pymysql, pg8000
 test_one (__main__.TestGradeCreate) ... ok
 test_two (__main__.TestGradeCreate) ... ok
 
-----------------------------------------------------------------------
+
 Ran 2 tests in 0.001s
 
 OK
