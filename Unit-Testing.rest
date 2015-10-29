@@ -19,7 +19,9 @@ Example
 =========
 
 ``grades_test.py``::
-
+    
+    import unittest
+    import copy
     def index():
         """
         Display the list of classes associated with the logged in user.
