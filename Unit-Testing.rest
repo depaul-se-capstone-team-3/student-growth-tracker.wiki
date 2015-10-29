@@ -111,6 +111,9 @@ ________
 ```python
 def test_one(self):
 ```
+```python
+def test_two(self):
+```
 In order for the python unittest lib to detects any test case, it must be named starting with lower case "test_".
 
 ________
