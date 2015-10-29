@@ -18,10 +18,8 @@ Some article and example on Unit Testing with web2py.
 Example
 =========
 
-grades_test:
+''grades_test.py''::
 
-.. highlight:: python
-   :linenothreshold: 5
 
 import unittest
 import copy
