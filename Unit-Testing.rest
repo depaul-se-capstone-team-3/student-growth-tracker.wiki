@@ -20,7 +20,7 @@ Example
 
 ``grades_test.py``
 
-```python    
+```python  
     import unittest
     from gluon.globals import Request
 
