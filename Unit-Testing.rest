@@ -19,7 +19,8 @@ Example
 =========
 
 ``grades_test.py``::
-    
+
+```python    
     import unittest
     from gluon.globals import Request
 
@@ -36,6 +37,7 @@ Example
     suite = unittest.TestSuite()
     suite.addTest(unittest.makeSuite(TestGradeCreate))
     unittest.TextTestRunner(verbosity=2).run(suite)
+```
 
 To run in command prompt, navigate to web2py folder then type the following:
 
