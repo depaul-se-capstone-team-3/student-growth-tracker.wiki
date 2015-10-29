@@ -4,3 +4,10 @@ Stuff to read
 Some article and example on Unit Testing with web2py.
 
 "Official Example":http://web2py.com/AlterEgo/default/show/260
+Note: Read the very last sentence at the very bottom first.
+
+"Official Example2":http://www.web2py.com/AlterEgo/default/show/213
+
+"Skeleton Example":https://github.com/pmcilwaine/web2py_unit_test
+
+"Good Example":http://www.web2pyslices.com/slice/show/1392/unit-testing
