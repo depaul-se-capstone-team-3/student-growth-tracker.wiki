@@ -81,3 +81,19 @@ In this particular example, it is accessing the "Grade" controller.
 class TestGradeCreate(unittest.TestCase):
 ```
 Is a python convention to name the class to start with "Test" and with upper case "T".
+
+
+
+```python
+def test_one(self):
+```
+In order for the python unittest lib to detects any test case, it must be named starting with lower case "test_".
+
+
+
+```python
+suite = unittest.TestSuite()
+suite.addTest(unittest.makeSuite(TestGradeCreate))
+unittest.TextTestRunner(verbosity=2).run(suite)
+```
+This is code to run the test, you just have to give it the appropriate class name. In this case ``TestGradeCreate``
