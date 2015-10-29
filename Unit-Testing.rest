@@ -39,4 +39,5 @@ Example
 
 To run in command prompt, navigate to web2py folder then type the following:
 
-''Command Prompt''::
+@bc
+python web2py.py -S student_growth_tracker\testing\test_controllers -M -R applications\student_growth_tracker\testing\test_controllers\grades_test.py
