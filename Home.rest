@@ -2,8 +2,9 @@
  Student Growth Tracker Wiki
 =============================
 
-This project is currently closed to outside contributions as it's the DePaul
-University CDM_ Capstone Software Engineering project for the authors listed in Readme.rst.
+This project is currently closed to outside contributions as it's the `DePaul
+University CDM`_ Capstone Software Engineering project for the authors listed
+in Readme.rst.
 
 Contributing
 ============

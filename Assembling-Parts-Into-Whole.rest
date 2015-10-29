@@ -13,7 +13,7 @@ Controller:
 
 ``classes.py``
 
-.. code_block:: Python
+.. code:: python
 
     def index():
         """
@@ -156,7 +156,7 @@ View:
 
 ``views/classes/index.html``
 
-.. code_block:: html
+.. code:: html
 
    {{extend 'layout.html'}}
 
