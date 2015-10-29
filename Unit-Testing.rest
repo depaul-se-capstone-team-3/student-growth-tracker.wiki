@@ -64,4 +64,4 @@ unittest.TextTestRunner(verbosity=2).run(suite)
 
 ``python web2py.py -S student_growth_tracker\testing\test_controllers -M -R applications\student_growth_tracker\testing\test_controllers\grades_test.py``
 
-
+**Note: This is a unit test working with web2py, still researching how to connect and test database in web2py.**
