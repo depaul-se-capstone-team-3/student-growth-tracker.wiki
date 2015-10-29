@@ -22,50 +22,39 @@ Example
     
     import unittest
     import copy
-    def index():
-        """
-        Display the list of classes associated with the logged in user.
+    from gluon.globals import Request
+    #from gluon import current
+    #db = DAL('sqlite://storage.sqlite')
+    #current.db = db
 
-        ...
-        """
+    execfile("applications/student_growth_tracker/controllers/grades.py", globals())
 
-        teacher_id = auth.user_id # Cache the user id of the logged-in teacher
-                                  # to make it easier to access and recognize.
+    #db = test_db
+    #db(db.grade.id>0).delete()
+    #db.commit()
 
-        # Check if we were passed a class id. If so, it's stored in ``class_id``.
-        # If not, ``class_id`` gets ``None``.
-        # I'm using a common Python idiom here.
-        # Note to self: Find the link to the explanation and add it here.
-        class_id = (request.args(0) != None) and request.args(0, cast=int) or None
 
-        # Create a ``Query`` object that represents the set of classes
-        # associated with the teacher currently logged in.
-        # The ``teacher_classes`` Query object is never used directly to query
-        # the database. It is used as the base upon which other queries are built.
-        teachers_classes = ((db.gradebook.teacher==teacher_id) &
-                            (db.gradebook.classes==db.classes.id))
+    #to run in command prompt, navigate to web2py folder then type the following:
+    #python web2py.py -S student_growth_tracker\testing\test_controllers -M -R         applications\student_growth_tracker\testing\test_controllers\grades_test.py
 
-        # If we were given a class id, update the query to
-        # only include that class.
-        if class_id:
-            teachers_classes &= db.gradebook.classes==class_id
+    class TestGradeCreate(unittest.TestCase):
+    #    def setUp(self):
+    #        test_db = DAL('sqlite://testing.sqlite')  # Name and location of the test DB file
+    #        for tablename in db.tables:  # Copy tables!
+    #            table_copy = [copy.copy(f) for f in db[tablename]]
+    #            test_db.define_table(tablename, *table_copy)
 
-        # To display the name of the content area for the class,
-        # we need to add the information from the ``db.contentarea`` table.
-        class_query = (teachers_classes &
-                       (db.classes.content_area==db.contentarea.id))
+    #        db = test_db
+    #        db(db.grade.id>0).delete()
+    #        db.commit()
 
-        # We use the ``class_query`` Query object to get the ``Set``
-        # of records we'll display in the view.
-        class_list = db(class_query).select(db.classes.id, db.classes.name,
-                                            db.contentarea.id, db.contentarea.name)
+        def test_one(self):
+            self.assertEqual('foo'.upper(), 'FOO')
 
-        # To get the list of students in the class, we need to add
-        # information from the student tables. We start with the
-        # ``teachers_classes`` query, which restricts the students
-        # to the members of the class.
-        class_roster_query = (teachers_classes &
-                              (db.classes.id==db.student_classes.class_id) &
-                              (db.student_classes.student_id==db.student.id) &
-                              (db.student.user_id==db.auth_user.id))
+        def test_two(self):
+            self.assertEqual('boo'.upper(), 'BOO')
 
+        
+    suite = unittest.TestSuite()
+    suite.addTest(unittest.makeSuite(TestGradeCreate))
+    unittest.TextTestRunner(verbosity=2).run(suite)
