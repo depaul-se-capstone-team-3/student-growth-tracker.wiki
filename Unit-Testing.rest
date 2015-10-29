@@ -11,3 +11,6 @@ Some article and example on Unit Testing with web2py.
 "Skeleton Example":https://github.com/pmcilwaine/web2py_unit_test
 
 "Good Example":http://www.web2pyslices.com/slice/show/1392/unit-testing
+
+"Python Unit Test Convention":https://docs.python.org/2/library/unittest.html
+  Important: A testcase is created by subclassing unittest.TestCase. The three individual tests are defined with methods whose names start with the letters test. This naming convention informs the test runner about which methods represent tests.
