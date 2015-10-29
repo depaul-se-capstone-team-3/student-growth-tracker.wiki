@@ -18,6 +18,52 @@ Some article and example on Unit Testing with web2py.
 Example
 =========
 
-''grades_test.py''::
+``classes.py``::
 
+    def index():
+        """
+        Display the list of classes associated with the logged in user.
+
+        ...
+        """
+
+        teacher_id = auth.user_id # Cache the user id of the logged-in teacher
+                                  # to make it easier to access and recognize.
+
+        # Check if we were passed a class id. If so, it's stored in ``class_id``.
+        # If not, ``class_id`` gets ``None``.
+        # I'm using a common Python idiom here.
+        # Note to self: Find the link to the explanation and add it here.
+        class_id = (request.args(0) != None) and request.args(0, cast=int) or None
+
+        # Create a ``Query`` object that represents the set of classes
+        # associated with the teacher currently logged in.
+        # The ``teacher_classes`` Query object is never used directly to query
+        # the database. It is used as the base upon which other queries are built.
+        teachers_classes = ((db.gradebook.teacher==teacher_id) &
+                            (db.gradebook.classes==db.classes.id))
+
+        # If we were given a class id, update the query to
+        # only include that class.
+        if class_id:
+            teachers_classes &= db.gradebook.classes==class_id
+
+        # To display the name of the content area for the class,
+        # we need to add the information from the ``db.contentarea`` table.
+        class_query = (teachers_classes &
+                       (db.classes.content_area==db.contentarea.id))
+
+        # We use the ``class_query`` Query object to get the ``Set``
+        # of records we'll display in the view.
+        class_list = db(class_query).select(db.classes.id, db.classes.name,
+                                            db.contentarea.id, db.contentarea.name)
+
+        # To get the list of students in the class, we need to add
+        # information from the student tables. We start with the
+        # ``teachers_classes`` query, which restricts the students
+        # to the members of the class.
+        class_roster_query = (teachers_classes &
+                              (db.classes.id==db.student_classes.class_id) &
+                              (db.student_classes.student_id==db.student.id) &
+                              (db.student.user_id==db.auth_user.id))
 
