@@ -24,8 +24,8 @@ Python Unit Test Convention
 -----------
 
 A test case is created by subclassing ``unittest.TestCase``. Individual tests
-are defined with methods whose names start with the letters ``test``. This naming
-convention informs the test runner about which methods represent tests.
+are defined with methods whose names start with the letters ``test``. This
+naming convention informs the test runner about which methods represent tests.
 
 ---------
  Example
@@ -33,6 +33,9 @@ convention informs the test runner about which methods represent tests.
 
 This example is a combination of the `GitHub example`_ and the `Old and horribly
 out of date example`_.
+
+This example should be at:
+``..\web2py\applications\student_growth_tracker\testing\test_controllers\grades_test.py``
 
 ``grades_test.py``
 
@@ -48,14 +51,6 @@ out of date example`_.
           #current.db = db
 
           execfile("applications/student_growth_tracker/controllers/grades.py", globals())
-
-          #db = test_db
-          #db(db.grade.id>0).delete()
-          #db.commit()
-
-
-          #to run in command prompt, navigate to web2py folder then type the following:
-          #python web2py.py -S student_growth_tracker -M -R applications\student_growth_tracker\testing\test_controllers\grades_test.py
 
           class TestGradeCreate(unittest.TestCase):
           #    def setUp(self):
@@ -79,12 +74,70 @@ out of date example`_.
           suite.addTest(unittest.makeSuite(TestGradeCreate))
           unittest.TextTestRunner(verbosity=2).run(suite)
 
-To run in command prompt, navigate to web2py folder then type the following:
+**To run in command prompt, navigate to web2py folder then type the following:**
+
+.. code:: shell
+          web2py.py -S student_growth_tracker\testing\test_controllers -M -R applications\student_growth_tracker\testing\test_controllers\grades_test.py
+
+.. rubric:: Note: This is a unit test working with web2py, still researching how to
+            connect to database in web2py.**
+
+.. code:: shell
+
+          C:\Users\A\Desktop\web2py>python web2py.py -S student_growth_tracker\testing\test_controllers -M -R
+          applications\student_growth_tracker\testing\test_controllers\grades_test.py
+          No handlers could be found for logger "web2py"
+          web2py Web Framework
+          Created by Massimo Di Pierro, Copyright 2007-2015
+          Version 2.12.3-stable+timestamp.2015.08.19.00.18.03
+          Database drivers available: sqlite3, imaplib, pyodbc, pymysql, pg8000
+          test_one (__main__.TestGradeCreate) ... ok
+          test_two (__main__.TestGradeCreate) ... ok
+
+          ----------------------------------------------------------------------
+          Ran 2 tests in 0.001s
+
+          OK
+
+If your tests passed, you should see something like this indicating your test was "OK"
+
+.. code:: python
+
+          execfile("applications/student_growth_tracker/controllers/grades.py", globals())
+
+This is for telling the unit test which controllers you are testing so that it
+can access the functions in that controller.
+
+In this particular example, it is accessing the "Grades" controller. 
 
 .. code:: python
 
           python web2py.py -S student_growth_tracker\testing\test_controllers -M -R applications\student_growth_tracker\testing\test_controllers\grades_test.py
 
+.. code:: python
+
+          class TestGradeCreate(unittest.TestCase):
+
+Is a python convention to name the class to start with "Test" and with upper
+case "T".
+
+.. code:: python
+          def test_one(self):
+
+          def test_two(self):
+
+In order for the python unittest lib to detects any test case, it must be named
+starting with lower case "test_".
+
+
+.. code:: python
+
+          suite = unittest.TestSuite()
+          suite.addTest(unittest.makeSuite(TestGradeCreate))
+          unittest.TextTestRunner(verbosity=2).run(suite)
+
+This is code to run the test, you just have to give it the appropriate class
+name. In this case ``TestGradeCreate``.
 
 .. _Book example: http://web2py.com/books/default/chapter/29/14/other-recipes#Functional-testing
 .. _GitHub example: https://github.com/pmcilwaine/web2py_unit_test
