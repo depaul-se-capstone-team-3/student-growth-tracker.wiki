@@ -96,4 +96,4 @@ suite = unittest.TestSuite()
 suite.addTest(unittest.makeSuite(TestGradeCreate))
 unittest.TextTestRunner(verbosity=2).run(suite)
 ```
-This is code to run the test, you just have to give it the appropriate class name. In this case ``TestGradeCreate``
+This is code to run the test, you just have to give it the appropriate class name. In this case ``TestGradeCreate`` .
