@@ -20,7 +20,8 @@ Example
 
 grades_test:
 
-.. code-bloack: python
+.. highlight:: python
+   :linenothreshold: 5
 
 import unittest
 import copy
