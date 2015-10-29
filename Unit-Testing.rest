@@ -78,22 +78,21 @@ This is for telling the unit test which controllers you are testing so that it c
 
 In this particular example, it is accessing the "Grade" controller. 
 
-
+________
 
 ```python
 class TestGradeCreate(unittest.TestCase):
 ```
 Is a python convention to name the class to start with "Test" and with upper case "T".
 
-
+________
 
 ```python
 def test_one(self):
 ```
 In order for the python unittest lib to detects any test case, it must be named starting with lower case "test_".
 
-
-
+________
 ```python
 suite = unittest.TestSuite()
 suite.addTest(unittest.makeSuite(TestGradeCreate))
