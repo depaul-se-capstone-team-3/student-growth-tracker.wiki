@@ -71,3 +71,5 @@ ________
 ```python
 execfile("applications/student_growth_tracker/controllers/grades.py", globals())
 ```
+This is for telling the unit test which controllers you are testing so that it can access the functions in that controller.
+In this particular example, it is accessing the "Grade" controller. 
