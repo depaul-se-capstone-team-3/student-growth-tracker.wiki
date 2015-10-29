@@ -18,8 +18,9 @@ Some article and example on Unit Testing with web2py.
 Example
 =========
 
-Our example::
+grades_test::
 
+pre
 import unittest
 import copy
 
