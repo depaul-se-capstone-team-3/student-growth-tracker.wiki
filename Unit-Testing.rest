@@ -18,7 +18,7 @@ Some article and example on Unit Testing with web2py.
 Example
 =========
 
-``classes.py``::
+``grades_test.py``::
 
     def index():
         """
