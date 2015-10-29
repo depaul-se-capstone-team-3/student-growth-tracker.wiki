@@ -20,7 +20,7 @@ Example
 
 grades_test::
 
-pre
+bc
 import unittest
 import copy
 
