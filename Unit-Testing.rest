@@ -69,7 +69,8 @@ unittest.TextTestRunner(verbosity=2).run(suite)
 
 **Note: This is a unit test working with web2py, still researching how to connect to database in web2py.**
 
-```C:\Users\A\Desktop\web2py>python web2py.py -S student_growth_tracker\testing\test_controllers -M -R
+```
+C:\Users\A\Desktop\web2py>python web2py.py -S student_growth_tracker\testing\test_controllers -M -R
 applications\student_growth_tracker\testing\test_controllers\grades_test.py
 No handlers could be found for logger "web2py"
 web2py Web Framework
@@ -83,8 +84,6 @@ test_two (__main__.TestGradeCreate) ... ok
 Ran 2 tests in 0.001s
 
 OK
-
-C:\Users\A\Desktop\web2py>
 
 ```
 
