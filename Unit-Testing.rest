@@ -36,10 +36,6 @@ execfile("applications/student_growth_tracker/controllers/grades.py", globals())
 #db(db.grade.id>0).delete()
 #db.commit()
 
-
-#to run in command prompt, navigate to web2py folder then type the following:
-#python web2py.py -S student_growth_tracker\testing\test_controllers -M -R applications\student_growth_tracker\testing\test_controllers\grades_test.py
-
 class TestGradeCreate(unittest.TestCase):
 #    def setUp(self):
 #        test_db = DAL('sqlite://testing.sqlite')  # Name and location of the test DB file
