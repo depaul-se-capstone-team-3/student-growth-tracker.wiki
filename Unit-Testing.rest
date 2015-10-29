@@ -20,7 +20,7 @@ Example
 
 grades_test:
 
-bc
+'''python
 import unittest
 import copy
 
