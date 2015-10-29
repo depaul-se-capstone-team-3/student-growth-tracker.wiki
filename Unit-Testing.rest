@@ -65,7 +65,7 @@ unittest.TextTestRunner(verbosity=2).run(suite)
 
 **To run in command prompt, navigate to web2py folder then type the following:**
 
-``python web2py.py -S student_growth_tracker\testing\test_controllers -M -R applications\student_growth_tracker\testing\test_controllers\grades_test.py``
+`` web2py.py -S student_growth_tracker\testing\test_controllers -M -R applications\student_growth_tracker\testing\test_controllers\grades_test.py``
 
 **Note: This is a unit test working with web2py, still researching how to connect to database in web2py.**
 
