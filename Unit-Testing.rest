@@ -69,7 +69,8 @@ unittest.TextTestRunner(verbosity=2).run(suite)
 
 **Note: This is a unit test working with web2py, still researching how to connect to database in web2py.**
 
-![https://drive.google.com/file/d/0B5qYfRsA3vvAN2JxZzg5R2JIVms/view?usp=sharing]
+
+!(https://drive.google.com/file/d/0B5qYfRsA3vvAN2JxZzg5R2JIVms/view?usp=sharing)
 
 ________
 
