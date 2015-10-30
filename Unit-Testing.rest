@@ -1,126 +1,147 @@
-==============
-Stuff to read
-==============
-Some article and example on Unit Testing with web2py.
+=================================
+ web2py Application Unit Testing
+=================================
 
-"Official Example":http://web2py.com/AlterEgo/default/show/260
+
+Articles and Examples
+=====================
+
+- `Book example`_
+- `GitHub example`_
+- `Old and horribly out of date example`_
   Note: Read the very last sentence at the very bottom first.
+- `Even older and more out of date example`_
+- `Good Example`_
 
-"Official Example2":http://www.web2py.com/AlterEgo/default/show/213
 
-"Skeleton Example":https://github.com/pmcilwaine/web2py_unit_test
+Python Unit Test Convention
+===========================
 
-"Good Example":http://www.web2pyslices.com/slice/show/1392/unit-testing
+`unittest library documentation`_
 
-"Python Unit Test Convention":https://docs.python.org/2/library/unittest.html
-  Important: A testcase is created by subclassing unittest.TestCase. The three individual tests are defined with methods whose names start with the letters test. This naming convention informs the test runner about which methods represent tests.
+-----------
+ Important
+-----------
 
-=========
-Example
-=========
+A test case is created by subclassing ``unittest.TestCase``. Individual tests
+are defined with methods whose names start with the letters ``test``. This
+naming convention informs the test runner about which methods represent tests.
+
+---------
+ Example
+---------
+
+This example is a combination of the `GitHub example`_ and the `Old and horribly
+out of date example`_.
 
 This example should be at:
 ``..\web2py\applications\student_growth_tracker\testing\test_controllers\grades_test.py``
 
 ``grades_test.py``
 
-```python
-import unittest
-import copy
+.. code:: python
 
-from gluon.globals import Request
+          import unittest
+          import copy
 
-#from gluon import current
-#db = DAL('sqlite://storage.sqlite')
-#current.db = db
+          from gluon.globals import Request
 
-execfile("applications/student_growth_tracker/controllers/grades.py", globals())
+          #from gluon import current
+          #db = DAL('sqlite://storage.sqlite')
+          #current.db = db
 
-#db = test_db
-#db(db.grade.id>0).delete()
-#db.commit()
+          execfile("applications/student_growth_tracker/controllers/grades.py", globals())
 
-class TestGradeCreate(unittest.TestCase):
-#    def setUp(self):
-#        test_db = DAL('sqlite://testing.sqlite')  # Name and location of the test DB file
-#        for tablename in db.tables:  # Copy tables!
-#            table_copy = [copy.copy(f) for f in db[tablename]]
-#            test_db.define_table(tablename, *table_copy)
+          class TestGradeCreate(unittest.TestCase):
+          #    def setUp(self):
+          #        test_db = DAL('sqlite://testing.sqlite')  # Name and location of the test DB file
+          #        for tablename in db.tables:  # Copy tables!
+          #            table_copy = [copy.copy(f) for f in db[tablename]]
+          #            test_db.define_table(tablename, *table_copy)
 
-#        db = test_db
-#        db(db.grade.id>0).delete()
-#        db.commit()
+          #        db = test_db
+          #        db(db.grade.id>0).delete()
+          #        db.commit()
 
-    def test_one(self):
-        self.assertEqual('foo'.upper(), 'FOO')
+          def test_one(self):
+          self.assertEqual('foo'.upper(), 'FOO')
 
-    def test_two(self):
-        self.assertEqual('boo'.upper(), 'BOO')
+          def test_two(self):
+          self.assertEqual('boo'.upper(), 'BOO')
 
-        
-suite = unittest.TestSuite()
-suite.addTest(unittest.makeSuite(TestGradeCreate))
-unittest.TextTestRunner(verbosity=2).run(suite)
-
-```
+          
+          suite = unittest.TestSuite()
+          suite.addTest(unittest.makeSuite(TestGradeCreate))
+          unittest.TextTestRunner(verbosity=2).run(suite)
 
 **To run in command prompt, navigate to web2py folder then type the following:**
 
-``web2py.py -S student_growth_tracker\testing\test_controllers -M -R applications\student_growth_tracker\testing\test_controllers\grades_test.py``
+.. code:: shell
+          web2py.py -S student_growth_tracker\testing\test_controllers -M -R applications\student_growth_tracker\testing\test_controllers\grades_test.py
 
-**Note: This is a unit test working with web2py, still researching how to connect to database in web2py.**
+.. rubric:: Note: This is a unit test working with web2py, still researching how to
+            connect to database in web2py.**
 
-```
-C:\Users\A\Desktop\web2py>python web2py.py -S student_growth_tracker\testing\test_controllers -M -R
-applications\student_growth_tracker\testing\test_controllers\grades_test.py
-No handlers could be found for logger "web2py"
-web2py Web Framework
-Created by Massimo Di Pierro, Copyright 2007-2015
-Version 2.12.3-stable+timestamp.2015.08.19.00.18.03
-Database drivers available: sqlite3, imaplib, pyodbc, pymysql, pg8000
-test_one (__main__.TestGradeCreate) ... ok
-test_two (__main__.TestGradeCreate) ... ok
+.. code:: shell
 
-----------------------------------------------------------------------
-Ran 2 tests in 0.001s
+          C:\Users\A\Desktop\web2py>python web2py.py -S student_growth_tracker\testing\test_controllers -M -R
+          applications\student_growth_tracker\testing\test_controllers\grades_test.py
+          No handlers could be found for logger "web2py"
+          web2py Web Framework
+          Created by Massimo Di Pierro, Copyright 2007-2015
+          Version 2.12.3-stable+timestamp.2015.08.19.00.18.03
+          Database drivers available: sqlite3, imaplib, pyodbc, pymysql, pg8000
+          test_one (__main__.TestGradeCreate) ... ok
+          test_two (__main__.TestGradeCreate) ... ok
 
-OK
+          ----------------------------------------------------------------------
+          Ran 2 tests in 0.001s
 
-```
+          OK
 
 If your tests passed, you should see something like this indicating your test was "OK"
 
-________
+.. code:: python
 
-```python
-execfile("applications/student_growth_tracker/controllers/grades.py", globals())
-```
-This is for telling the unit test which controllers you are testing so that it can access the functions in that controller.
+          execfile("applications/student_growth_tracker/controllers/grades.py", globals())
+
+This is for telling the unit test which controllers you are testing so that it
+can access the functions in that controller.
 
 In this particular example, it is accessing the "Grades" controller. 
 
-________
+.. code:: python
 
-```python
-class TestGradeCreate(unittest.TestCase):
-```
-Is a python convention to name the class to start with "Test" and with upper case "T".
+          python web2py.py -S student_growth_tracker\testing\test_controllers -M -R applications\student_growth_tracker\testing\test_controllers\grades_test.py
 
-________
+.. code:: python
 
-```python
-def test_one(self):
-```
-```python
-def test_two(self):
-```
-In order for the python unittest lib to detects any test case, it must be named starting with lower case "test_".
+          class TestGradeCreate(unittest.TestCase):
 
-________
+Is a python convention to name the class to start with "Test" and with upper
+case "T".
 
-```python
-suite = unittest.TestSuite()
-suite.addTest(unittest.makeSuite(TestGradeCreate))
-unittest.TextTestRunner(verbosity=2).run(suite)
-```
-This is code to run the test, you just have to give it the appropriate class name. In this case ``TestGradeCreate`` .
+.. code:: python
+          def test_one(self):
+
+          def test_two(self):
+
+In order for the python unittest lib to detects any test case, it must be named
+starting with lower case "test_".
+
+
+.. code:: python
+
+          suite = unittest.TestSuite()
+          suite.addTest(unittest.makeSuite(TestGradeCreate))
+          unittest.TextTestRunner(verbosity=2).run(suite)
+
+This is code to run the test, you just have to give it the appropriate class
+name. In this case ``TestGradeCreate``.
+
+.. _Book example: http://web2py.com/books/default/chapter/29/14/other-recipes#Functional-testing
+.. _GitHub example: https://github.com/pmcilwaine/web2py_unit_test
+.. _Old and horribly out of date example: http://web2py.com/AlterEgo/default/show/260
+.. _Even older and more out of date example: http://www.web2py.com/AlterEgo/default/show/213
+.. _Good Example: http://www.web2pyslices.com/slice/show/1392/unit-testing
+.. _unittest library documentation: https://docs.python.org/2/library/unittest.html
