@@ -1,8 +1,0 @@
-=========================
- Functional Requirements
-=========================
-
-#. Whenever you redirect a user, inform them via ``response.flash`` **AND**
-   ``session.flash`` about what happened and why.
-#. Put all localizable text into the ``T()`` helper. This should happen in both
-   controllers and views.

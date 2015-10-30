@@ -1,6 +1,0 @@
-============================
- Nonfunctional Requirements
-============================
-
-#. Use correct grammar, punctuation and complete sentences for all UI elements,
-   including flash messages, tool tips, documentation, etc.

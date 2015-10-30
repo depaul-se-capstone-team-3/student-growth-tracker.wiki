@@ -3,12 +3,17 @@
 =============================
 
 This project is currently closed to outside contributions as it's the `DePaul
-University CDM`_ Capstone Software Engineering project for the authors listed
+University CDM`_ Software Engineering Capstone project for the authors listed
 in Readme.rst.
+
 
 Contributing
 ============
 
+For those of us currently working on this project, and anyone who may work on it
+in the future, the coding standards are as follows:
+
+- PEP 8
 - [[Coding Standards|Coding-Standards]]
 - [[Code Examples|Examples]]
 
@@ -16,6 +21,17 @@ Contributing
 Requirements
 ============
 
-[[Functional Requirements|Functional-Requirements]]
+The actual requirements docs are in a secret vault in Norway, next to the seeds.
+These are just for convenience.
+
+[[Requirements|Requirements]]
+
+
+Technology
+==========
+
+[[Unit Testing|Unit-Testing]]
+
+[[Handsontable|Handsontable]]
 
 .. _DePaul University CDM: https://cdm.depaul.edu

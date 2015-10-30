@@ -1,0 +1,22 @@
+==============
+ Requirements
+==============
+
+This isn't really our requirements document, but it makes a convenient place to
+note new or updated requirements.
+
+
+Functional Requirements
+=======================
+
+#. Whenever you redirect a user, inform them via ``response.flash`` **AND**
+   ``session.flash`` about what happened and why.
+#. Put all localizable text into the ``T()`` helper. This should happen in both
+   controllers and views.
+
+
+Nonfunctional Requirements
+==========================
+
+#. Use correct grammar, punctuation and complete sentences for all UI elements,
+   including flash messages, tool tips, documentation, etc.
