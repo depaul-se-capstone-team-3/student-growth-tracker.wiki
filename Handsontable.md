@@ -39,6 +39,45 @@ http://www.pyguy.com/web2py/web2py-handsontable-tutorial-1-populating-a-handsont
 
 While I would not assume this is reliable for any reason, it is a good starting point for seeing how to interact **web2py** with handsontable. 
 
+
+##Example
+    <div id="grade_table">
+    </div>
+    <script type="text/javascript">
+        gradeTableData = {{=XML(grid.json())}},
+        container = document.getElementById('grade_table'),
+        gradeTable = new Handsontable(container,{
+            data: gradeTableData, 
+            colHeaders:[
+                "assignment Name",
+                "Date Assigned",
+                "Due Date",
+                "Grade Type",
+                "Total Score",
+                "Pass/Fail?"
+            ],
+            columns: [
+                {data: 'name'},
+                {data: 'date_assigned'},
+                {data: 'due_date'},
+                {data: 'grade_type'},
+                {data: 'score'},
+                {data: 'isPassFail'}
+        ],
+            minSpareRows: 0,
+            rowHeaders: false,
+            colWidths:[125,105,105,105,105,105,105],
+            manualColumnResize: true,
+            contextMenu:true});
+    </script>
+
+The div is necessary so that there is a container to place the table in. The big feature here is the second parameter when creating a new Handsontable. This is where we pass all the formatting parameters to make the table show and look the way we want it to. 
+
+###BIG NOTE
+
+An issue I ran into was that the javascript could not understand what a **var** was when trying to render the table, so it constantly was crashing. All the examples of using Handsontable within html show the use of **var** before a variable definition. Once I opened the javascript console in google chrome, it alerted me to the fact that it could not define **var**. I removed **var** from all the variables, and it started running correctly.
+
+
 For more information on how to format **Handsontable** check this link for the documentation:
 
 http://www.Docs.handsontable.com
