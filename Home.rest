@@ -38,8 +38,14 @@ Technology
  Utility scripts
 -----------------
 
+Windows
+-------
 - [[web2py_start.bat|https://gist.github.com/bpatzke/4c66e90fd4ae935eec90#file-web2py_start-bat]] - A windows batch script to start web2py using default settings.
 - [[web2py_int.bat|https://gist.github.com/bpatzke/36838a85720f11b6d521#file-web2py_int-bat]] - A windows batch script to start an interactive web2py session.
+
+MacOS/Linux
+-----------
+
 - [[web2py_start.sh|https://gist.github.com/bpatzke/a49c6cbbd6643c1d560f#file-web2py_start-sh]] - A bash shell script to start web2py using default settings.
 - [[web2py_int.sh|https://gist.github.com/bpatzke/82fadb73d01d2afef3af#file-web2py_int-sh]] - A bash shell script to start an interactive web2py session.
 
