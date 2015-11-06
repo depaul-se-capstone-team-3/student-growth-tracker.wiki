@@ -3,3 +3,14 @@
 ==========
 
 [[Assmbling parts into a whole|assembling-parts-into-whole]]
+
+CSS
+===
+
+------------------
+ Rotating objects
+------------------
+
+I added a `gist <https://gist.github.com/bpatzke/3813896298d25f4dd88b#file-rotated-object-css>`_ example of how to rotate objects using ``css``. I was thinking this might work for cleaning up the grades view by rotating the assignment names.
+
+FYI - I only played around with it a bit, so there may be more to it than the gist implies.
