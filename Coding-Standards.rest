@@ -29,6 +29,12 @@ but are not limited to:
   - If you have code that you may still need, then remove it when you merge it
     into your master branch before pushing to your repository.
 
+- Partially functional code.
+
+  - Code that is part of a component that is otherwise complete, except for the
+    broken portion, should be removed if the rest of the code is included in a
+    pull request.
+
 
 HTML Views
 ==========
