@@ -97,6 +97,25 @@ Header tags
 Python
 ======
 
+---------------
+ DAL shortcuts
+---------------
+
+The DAL library provides shortcuts if you need to access information in only one table. Using them makes the code much more concise and readable.
+
+See the `web2py documentation <http://web2py.com/books/default/chapter/29/06/the-database-abstraction-layer#Shortcuts>`_ for more details.
+
+For example, in the ``classes`` controller's ``overview`` action, to get the class name, we can replace this code::
+
+    query = teacher_classes_query(teacher_id, class_id)
+    class_query = db(query).select(db.classes.name)
+    class_query[0].name
+
+with this::
+
+    class_name = db.classes[class_id].name
+
+
 ----------
  Comments
 ----------
