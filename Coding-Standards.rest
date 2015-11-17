@@ -32,8 +32,8 @@ but are not limited to:
 - Broken code in an otherwise functional component.
 
   - Code that is part of a component that is otherwise complete, except for the
-    broken portion, should be removed if the rest of the code is included in a
-    pull request.
+    broken portion, should be removed if the rest of the code is still functional
+    without the broken portion, and will be included in a pull request.
 
 
 HTML Views
