@@ -17,6 +17,19 @@
            feel.
 
 
+Submit only clean code
+======================
+
+Remove all extraneous code prior to submitting a pull request. Examples include,
+but are not limited to:
+
+- ``print`` statements added for debugging.
+- Code that is commented out.
+
+  - If you have code that you may still need, then remove it when you merge it
+    into your master branch before pushing to your repository.
+
+
 HTML Views
 ==========
 
