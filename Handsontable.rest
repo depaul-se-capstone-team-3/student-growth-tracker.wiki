@@ -54,7 +54,7 @@ The command prompt will ask you something about sending reports from your
 computer to update the company on how `Handsontable`_ is working, just type y or n.
 
 
-**This next piece is from the `Handsontable`_ webpage:**
+**This next piece is from the Handsontable webpage:**
 
 
 `Bower`_ manages all dependencies so you can just sit back and wait. After
