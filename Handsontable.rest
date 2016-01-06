@@ -41,7 +41,7 @@ To download `Bower`_ simply type the following into a command prompt window
 
     $ npm install –g bower
 
-(I had to add `sudo` at the beginning so that I was the root user.)
+(I had to add ``sudo`` at the beginning so that I was the root user.)
 
 Once you have installed `Bower`_, installing `Handsontable`_ is as simple as
 typing:
@@ -59,7 +59,7 @@ computer to update the company on how `Handsontable`_ is working, just type y or
 
 `Bower`_ manages all dependencies so you can just sit back and wait. After
 `Handsontable`_ is downloaded, embed the code to your project -- you will find
-all the files in the `/dist` directory, therefore your code probably looks like:
+all the files in the ``/dist`` directory, therefore your code probably looks like:
 
 ::
 
