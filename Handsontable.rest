@@ -54,19 +54,17 @@ The command prompt will ask you something about sending reports from your
 computer to update the company on how `Handsontable`_ is working, just type y or n.
 
 
-.. topic:: This next piece is from the
-           `Handsontable`_ webpage:
+**This next piece is from the `Handsontable`_ webpage:**
 
 
-           `Bower`_ manages all dependencies so you can just sit back and wait.
-           After `Handsontable`_ is downloaded, embed the code to your project
-           -- you will find all the files in the `/dist` directory, therefore
-           your code probably looks like:
+`Bower`_ manages all dependencies so you can just sit back and wait. After
+`Handsontable`_ is downloaded, embed the code to your project -- you will find
+all the files in the `/dist` directory, therefore your code probably looks like:
 
-           ::
+::
 
-              <script src="/dist/handsontable.full.js"></script>
-              <link rel="stylesheet" media="screen" href="/dist/handsontable.full.css">
+   <script src="/dist/handsontable.full.js"></script>
+   <link rel="stylesheet" media="screen" href="/dist/handsontable.full.css">
 
 
 Using HandsOnTable in web2py:
