@@ -1,1 +1,41 @@
-Bulk Import
+==================
+ Bulk Data Import
+==================
+
+The admin section includes the ability to bulk import teachers, students,
+parents and classes. The bulk import functionality is found under the respective
+"Manage" sections.
+
+The following sections give the file format specifications for the import files.
+
+
+Teacher
+=======
+
+::
+   first_name,last_name,email,username,password
+   asdf,asdf,asdf@asdf.com,asdf,asdf
+
+
+Student
+=======
+
+::
+   first_name,last_name,email,username,password,school_id_number,grade_level,home_address,parent_email
+   asdf,asdf,asdf@asdf.com,asdf,asdf,1023,7,1313 Mockingbird Ln.,asdf@asdf.com
+
+
+Parent
+======
+
+::
+   first_name,last_name,email,username,password
+   pasdf,pasdf,pasdf@pasdf.com,pasdf,pasdf
+
+
+Classes
+=======
+
+::
+   name,grade_level,start_date,end_date,content_area
+   c1,8,03-01-2016,03-31-2016,Language Arts
