@@ -43,3 +43,12 @@ Classes
 
    name,grade_level,start_date,end_date,content_area
    c1,8,03-01-2016,03-31-2016,Language Arts
+
+
+Standards
+=========
+
+.. code::
+
+    reference_number,short_name,description,content_area,grade_level
+    7.LA.6,LA Standard Six,LA Standard Six Text,Language Arts,7
